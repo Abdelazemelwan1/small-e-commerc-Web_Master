@@ -14,6 +14,7 @@ import Carts from './components/Carts/Carts';
 import ProductDetails from './components/ProductDetails/ProductDetails';
 import CartContextProvider from './ConText/CartContextProvider';
 import ProtectedRoute from './components/ProtectedRoute/ProtectedRoute';
+import SplashCursor from './components/SplashCursor/SplashCursor'
 
 // QueryClientProvider
 
@@ -40,6 +41,8 @@ let router = createBrowserRouter([
         <CartContextProvider>
           <RouterProvider router={router}/>
           <Toaster />  
+          <SplashCursor />
+
         </CartContextProvider>
       </AuthContextProvider>
 
